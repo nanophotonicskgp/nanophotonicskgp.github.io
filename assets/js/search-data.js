@@ -74,9 +74,9 @@ ninja.data = [{
           description: "MTech student",
           section: "Members",handler: () => {
               window.location.href = "/members/Arijit_Sarkar";
-            },},{id: "members-",
-          title: '',
-          description: "",
+            },},{id: "members-bhargavi-veeraghattam",
+          title: 'Bhargavi Veeraghattam',
+          description: "PhD student",
           section: "Members",handler: () => {
               window.location.href = "/members/Bhargavi_Veeraghattam";
             },},{id: "members-biplab-dhara",
@@ -332,11 +332,6 @@ ninja.data = [{
           description: "SERB (DST, Young Scientist) (05.07.2013 – 04.07.2016)",
           section: "Projects",handler: () => {
               window.location.href = "/projects/project9/";
-            },},{id: "projects-project-template",
-          title: 'project template',
-          description: "another without an image. Some description about the project.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/project_/";
             },},{
         id: 'social-email',
         title: 'email',
