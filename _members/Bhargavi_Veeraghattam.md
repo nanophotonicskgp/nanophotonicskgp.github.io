@@ -13,8 +13,7 @@ lastname: Bhargavi Veeraghattam
 publications: '@*[author^=.*(Bhargavi.*Veeraghattam|Veeraghattam.*Bhargavi)]'
 
 teaser: >
-    PhD Thesis: Investigation of Ordered and Disordered Photonic Crystal Structures for Dynamic Sensing of Volatile Organic
-Compounds.
+    PhD Thesis: Investigation of Ordered and Disordered Photonic Crystal Structures for Dynamic Sensing of Volatile Organic Compounds.
 profile:
     name: Bhargavi Veeraghattam
     position: Post Doc at University of Delaware
