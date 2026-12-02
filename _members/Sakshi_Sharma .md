@@ -1,7 +1,7 @@
 ---
 layout: member
 inline: false
-group: Alumni
+group: Alumni (MTech)
 group_rank: 6
 team_collaborator: false
 year: 2017
