@@ -74,6 +74,11 @@ ninja.data = [{
           description: "MTech student",
           section: "Members",handler: () => {
               window.location.href = "/members/Arijit_Sarkar";
+            },},{id: "members-",
+          title: '',
+          description: "",
+          section: "Members",handler: () => {
+              window.location.href = "/members/Bhargavi_Veeraghattam";
             },},{id: "members-biplab-dhara",
           title: 'Biplab Dhara',
           description: "PhD student",
@@ -149,6 +154,11 @@ ninja.data = [{
           description: "PhD student",
           section: "Members",handler: () => {
               window.location.href = "/members/Renu_Yadav";
+            },},{id: "members-rina-mudi",
+          title: 'Rina Mudi',
+          description: "PhD student",
+          section: "Members",handler: () => {
+              window.location.href = "/members/Rina_Mudi";
             },},{id: "members-romala-sattibabu",
           title: 'Romala Sattibabu',
           description: "PhD student",
