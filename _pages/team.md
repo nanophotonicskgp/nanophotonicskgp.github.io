@@ -15,7 +15,7 @@ nav_order: 7
     {% for member in members %}
     <div class="col mb-4">
       <div class="card h-100 {% if member.inline == false %}hoverable{% endif %}">
-        <img src="{{ '/assets/img/' | append: member.profile.image | relative_url }}" class="card-img-top img-fluid" alt="{{ member.profile.name }}" style="object-fit: cover; height: 250px;" />
+        <img src="{{ '/assets/img/team/' | append: member.profile.image | relative_url }}" class="card-img-top img-fluid" alt="{{ member.profile.name }}" style="object-fit: cover; height: 250px;" />
         <div class="team card-body d-flex flex-column">
           {% if member.inline == false %}
             {% if member.external == true %}
@@ -43,22 +43,22 @@ nav_order: 7
                 <a href="tel:{{ member.profile.phone }}" class="card-link"><i class="fas fa-phone"></i></a>
               {% endif %}
               {% if member.profile.orcid %}
-                <a href="https://orcid.org{{ member.profile.orcid }}" class="card-link" target="_blank"><i class="fab fa-orcid"></i></a>
+                <a href="https://orcid.org/{{ member.profile.orcid }}" class="card-link" target="_blank"><i class="fab fa-orcid"></i></a>
               {% endif %}
               {% if member.profile.twitter %}
-                <a href="https://twitter.com{{ member.profile.twitter }}" class="card-link" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://twitter.com/{{ member.profile.twitter }}" class="card-link" target="_blank"><i class="fab fa-twitter"></i></a>
               {% endif %}
               {% if member.profile.github %}
-                <a href="https://github.com{{ member.profile.github }}" class="card-link" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://github.com/{{ member.profile.github }}" class="card-link" target="_blank"><i class="fab fa-github"></i></a>
               {% endif %}
               {% if member.profile.linkedin %}
-                <a href="https://linkedin.com{{ member.profile.linkedin }}" class="card-link" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://linkedin.com/in/{{ member.profile.linkedin }}" class="card-link" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
               {% endif %}  
               {% if member.profile.researchgate %}
-                <a href="https://researchgate.net{{ member.profile.researchgate }}" class="card-link" target="_blank"><i class="ai ai-researchgate"></i></a>
+                <a href="https://researchgate.net/profile/{{ member.profile.researchgate }}" class="card-link" target="_blank"><i class="ai ai-researchgate"></i></a>
               {% endif %}  
               {% if member.profile.gscholar %}
-                <a href="https://google.com{{ member.profile.gscholar }}" class="card-link" target="_blank"><i class="ai ai-google-scholar"></i></a>
+                <a href="https://scholar.google.com/citations?user={{ member.profile.gscholar }}" class="card-link" target="_blank"><i class="ai ai-google-scholar"></i></a>
               {% endif %}  
               {% if member.profile.website %}
                 <a href="{{ member.profile.website }}" class="card-link" target="_blank"><i class="fas fa-globe"></i></a>
