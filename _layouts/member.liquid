@@ -22,13 +22,13 @@ layout: default
     {% if page.profile %}
       <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
         {% if page.profile.image %}
-          {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
+          {% assign profile_image_path = page.profile.image | prepend: 'assets/img/team/' %}
           {% if page.profile.image_circular %}
             {% assign profile_image_class = 'img-fluid z-depth-1 rounded-circle' %}
           {% else %}
             {% assign profile_image_class = 'img-fluid z-depth-1 rounded' %}
           {% endif %}
-          {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px) 30vw, 95vw"{% endcapture %}
+          {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3 }}px, (min-width: 576px) 30vw, 95vw"{% endcapture %}
           {%
             include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.name
             cache_bust=true
@@ -38,38 +38,50 @@ layout: default
         <!-- Member Social & Contact Icons Below Photo -->
         <div class="member-social text-center mt-2 mb-2" style="font-size: 1.4rem;">
           {% if page.profile.email %}
-            <a href="mailto:{{ page.profile.email }}" title="Email" class="mx-1"><i class="fas fa-envelope"></i></a>
+            <a href="mailto:{{ page.profile.email | strip | encode_email }}" title="email" class="mx-1"><i class="fas fa-envelope"></i></a>
           {% endif %}
           {% if page.profile.phone %}
-            <a href="tel:{{ page.profile.phone }}" title="Phone" class="mx-1"><i class="fas fa-phone"></i></a>
+            <a href="tel:{{ page.profile.phone | strip | remove: ' ' }}" title="Phone" class="mx-1"><i class="fas fa-phone"></i></a>
           {% endif %}
           {% if page.profile.orcid %}
-            <a href="https://orcid.org{{ page.profile.orcid }}" title="ORCID" class="mx-1" target="_blank" rel="noopener noreferrer"><i class="fab fa-orcid"></i></a>
+            {% assign orcid_id = page.profile.orcid | strip | remove: 'https://orcid.org' | remove: 'http://orcid.org' | remove_first: '/' %}
+            <a href="https://orcid.org{{ orcid_id }}" title="ORCID" class="mx-1" target="_blank" rel="noopener noreferrer"><i class="fab fa-orcid"></i></a>
           {% endif %}
           {% if page.profile.gscholar %}
-            <a href="https://google.com{{ page.profile.gscholar }}" title="Google Scholar" class="mx-1" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar"></i></a>
+            {% assign gscholar_id = page.profile.gscholar | strip | remove: 'https://google.com' | remove: 'http://google.com' %}
+            <a href="https://scholar.google.com/citations?user={{ gscholar_id }}" title="Google Scholar" class="mx-1" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar"></i></a>
           {% endif %}
           {% if page.profile.researchgate %}
-            <a href="https://researchgate.net{{ page.profile.researchgate }}" title="ResearchGate" class="mx-1" target="_blank" rel="noopener noreferrer"><i class="ai ai-researchgate"></i></a>
+            {% assign rg_id = page.profile.researchgate | strip | remove: 'https://researchgate.net' | remove: 'http://researchgate.net' | remove_first: '/' %}
+            <a href="https://researchgate.net/profile/{{ rg_id }}" title="ResearchGate" class="mx-1" target="_blank" rel="noopener noreferrer"><i class="ai ai-researchgate"></i></a>
           {% endif %}
           {% if page.profile.github %}
-            <a href="https://github.com{{ page.profile.github }}" title="GitHub" class="mx-1" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+            {% assign github_id = page.profile.github | strip | remove: 'https://github.com' | remove: 'http://github.com' | remove_first: '@' | remove_first: '/' %}
+            <a href="https://github.com{{ github_id }}" title="GitHub" class="mx-1" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
           {% endif %}
           {% if page.profile.linkedin %}
-            <a href="https://linkedin.com{{ page.profile.linkedin }}" title="LinkedIn" class="mx-1" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+            {% assign linkedin_id = page.profile.linkedin | strip | remove: 'https://linkedin.com' | remove: 'https://linkedin.com' | remove: 'http://linkedin.com' | remove_first: '/' %}
+            <a href="https://linkedin.com{{ linkedin_id }}" title="LinkedIn" class="mx-1" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
           {% endif %}
           {% if page.profile.twitter %}
-            <a href="https://twitter.com{{ page.profile.twitter }}" title="Twitter" class="mx-1" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+            {% assign x_handle = page.profile.twitter | strip | remove: 'https://twitter.com' | remove: 'https://x.com' | remove: 'http://twitter.com' | remove: 'http://x.com' | remove_first: '@' | remove_first: '/' %}
+            <a href="https://x.com{{ x_handle }}" title="X" class="mx-1" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-x-twitter"></i></a>
           {% endif %}
           {% if page.profile.website %}
-            <a href="{{ page.profile.website }}" title="Personal Website" class="mx-1" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe"></i></a>
+            {% assign site_url = page.profile.website | strip %}
+            {% unless site_url contains '://' %}
+              {% assign site_url = site_url | prepend: 'https://' %}
+            {% endunless %}
+            <a href="{{ site_url }}" title="Personal Website" class="mx-1" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe"></i></a>
           {% endif %}
           {% if page.profile.cv %}
+            {% assign cv_path = page.profile.cv | strip %}
             <a
-              {% if page.profile.cv contains '://' %}
-                href="{{ page.profile.cv }}"
+              {% if cv_path contains '://' %}
+                href="{{ cv_path }}"
               {% else %}
-                href="{{ page.profile.cv | prepend: 'assets/pdf/' | relative_url }}"
+                {% assign cv_path = cv_path | remove_first: '/' | remove_first: 'assets/pdf/' %}
+                href="{{ cv_path | prepend: 'assets/pdf/' | relative_url }}"
               {% endif %}
               title="CV"
               class="mx-1"
@@ -102,4 +114,5 @@ layout: default
         {% bibliography --query {{ page.publications }} %}
       </div>
     {% endif %}
-
+  </article>
+</div>
