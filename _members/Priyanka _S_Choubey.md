@@ -18,7 +18,7 @@ profile:
     name: Priyanka S. Choubey
     position: Postdoctoral Researcher, Northumbria University, UK
     align: right
-    image: team/priyanka_s_choubey.jpg
+    image: priyanka_s_choubey.jpg
     role: 
     email: priyankachoubey95@gmail.com
     github: 

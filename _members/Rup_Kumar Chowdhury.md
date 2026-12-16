@@ -17,7 +17,7 @@ profile:
     name: Rup Kumar Chowdhury
     position: Scientist at CSIR - National Physical Laboratory
     align: right
-    image: team/rup_kumar_chowdhury.jpg
+    image: rup_kumar_chowdhury.jpg
     role: 
     email: rup.nplindia@csir.res.in
     github: 

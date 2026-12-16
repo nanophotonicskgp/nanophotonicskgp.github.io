@@ -16,7 +16,7 @@ profile:
   name: Biplab Mahapatra
   position: Doctoral Student
   align: right
-  image: team/biplab-mahapatra.jpg 
+  image: biplab-mahapatra.jpg 
   role:
   email: biplabmahapatra2018@gmail.com
   github:

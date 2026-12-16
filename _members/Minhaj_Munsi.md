@@ -19,7 +19,7 @@ profile:
     name: Minhaj Munshi
     position: Research Assistant at the Institute of Photonics, Leibniz University Hannover, Germany 
     align: right
-    image: team/Minhaj.jpg
+    image: Minhaj.jpg
     role: 
     email: minhajmunshi25@gmail.com
     github: 

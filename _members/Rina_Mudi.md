@@ -18,7 +18,7 @@ profile:
     name: Rina Mudi
     position: Research scientist at IISER Berhampur
     align: right
-    image: team/rina_mudi.jpg
+    image: rina_mudi.jpg
     role: 
     email: rina.mudi08@gmail.com
     github: 

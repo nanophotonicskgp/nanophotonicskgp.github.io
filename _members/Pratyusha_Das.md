@@ -18,7 +18,7 @@ profile:
     name: Pratyusha Das
     position: Research Engineer, Laboratoire ICB, France
     align: right
-    image: team/pratyusha_das.jpg
+    image: pratyusha_das.jpg
     role: 
     email: 
     github: 

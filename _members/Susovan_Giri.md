@@ -17,7 +17,7 @@ profile:
     name: Susovan Giri
     position: Doctoral Student 
     align: right
-    image: team/susovan_giri.jpeg
+    image: susovan_giri.jpeg
     role: 
     email:  
     github:  

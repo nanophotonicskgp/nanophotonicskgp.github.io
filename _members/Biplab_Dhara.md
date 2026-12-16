@@ -17,7 +17,7 @@ profile:
     name: Biplab Dhara
     position: Doctoral Student 
     align: right
-    image: team/Biplab_Dhara.jpg
+    image: Biplab_Dhara.jpg
     role: 
     email: biplabdhara.24@kgpian.iitkgp.ac.in
     researchgate: Biplab-Dhara

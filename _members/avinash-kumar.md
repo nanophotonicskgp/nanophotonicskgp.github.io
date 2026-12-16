@@ -20,7 +20,7 @@ profile:
         Department of Physics<br />
         Indian Institute of Technology Kharagpur<br />
         WB, India.
-  image: team/avinash_kumar.jpeg
+  image: avinash_kumar.jpeg
 title: Avinash Kumar
 group: Post Doctoral Researcher
 group_rank: 2

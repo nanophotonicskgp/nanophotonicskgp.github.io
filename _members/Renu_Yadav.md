@@ -18,7 +18,7 @@ profile:
     name: Renu Yadav
     position: Research Associate at University of Bristol
     align: right
-    image: team/renu_yadav.jpg
+    image: renu_yadav.jpg
     role: 
     email: renuyadav281996@gmail.com
     github: 

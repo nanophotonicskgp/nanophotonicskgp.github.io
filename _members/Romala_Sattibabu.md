@@ -17,7 +17,7 @@ profile:
     name: Romala Sattibabu
     position:  postdoctoral researcher, Paderborn University, Germany
     align: right
-    image: team/romala_sattibabu.jpg
+    image: romala_sattibabu.jpg
     role: 
     email: sattibabu.mail@gmail.com
     github: 

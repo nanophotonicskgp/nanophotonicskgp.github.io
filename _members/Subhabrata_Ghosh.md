@@ -17,7 +17,7 @@ profile:
     name: Subhabrata Ghosh 
     position: Senior Scientist, PicoQuant GmbH
     align: right
-    image: team/subhabrata_ghosh.jpg
+    image: subhabrata_ghosh.jpg
     role: 
     email: subhabrataghosh13@gmail.com
     github: 

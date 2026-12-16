@@ -18,7 +18,7 @@ profile:
     name: Sarbojit Mukherjee
     position: Principal Engineer Design Engineering, GlobalFoundries
     align: right
-    image: team/sarbojit_mukherjee.jpg
+    image: sarbojit_mukherjee.jpg
     role: 
     email:  sarbojitmukherjee92@gmail.com
     github: 

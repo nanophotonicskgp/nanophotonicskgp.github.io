@@ -17,7 +17,7 @@ profile:
     name: Subhajit Jana
     position: Postdoctoral Researcher, National University of Singapore
     align: right
-    image: team/subhajit_jana.jpg
+    image: subhajit_jana.jpg
     role: 
     email:  
     github: 

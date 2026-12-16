@@ -20,7 +20,7 @@ profile:
     name: Sudha Maria Lis S
     position: Researcher level 3, CNR-IFN, Institute of Photonics and Nanotechnologies - Trento
     align: right
-    image: team/Sudha_Maria.jpg
+    image: Sudha_Maria.jpg
     role: 
     email: sscaria@fbk.eu, sudhamarialis.scaria@cnr.it
     github: 

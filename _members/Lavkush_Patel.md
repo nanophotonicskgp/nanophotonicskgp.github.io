@@ -18,7 +18,7 @@ profile:
     name: Lavkush Patel
     position: MTech Student 
     align: right
-    image: team/Lavkush_Patel.jpeg
+    image: Lavkush_Patel.jpeg
     role: 
     email: lavkush7398.24@kgpian.iitkgp.ac.in
     linkedin: lavkush-patel-ba960b321

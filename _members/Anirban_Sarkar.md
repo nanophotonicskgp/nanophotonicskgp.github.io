@@ -18,7 +18,7 @@ profile:
     name: Anirban Sarkar 
     position: Assistant Professor, Department of Physics, National institute of Technology Calicut, India
     align: right
-    image: team/anirban_sarkar.jpg
+    image: anirban_sarkar.jpg
     role: 
     email: anirban@nitc.ac.in
     github: 

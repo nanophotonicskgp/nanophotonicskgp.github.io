@@ -17,7 +17,7 @@ profile:
     name: Somnath Pandit
     position: Senior Research Fellow
     align: right
-    image: team/Somnath_Pandit.jpg
+    image: Somnath_Pandit.jpg
     role: 
     email: panditsomnath@kgpian.iitkgp.ac.in
     linkedin: panditsomnath10016

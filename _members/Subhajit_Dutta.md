@@ -18,7 +18,7 @@ profile:
     name: Subhajit Dutta
     position: Senior Research Scholar
     align: right
-    image: team/Subhajit_Dutta.jpg
+    image: Subhajit_Dutta.jpg
     role: 
     email: subhajitdutta763@gmail.com
     gscholar: DGRgr2QAAAAJ 
